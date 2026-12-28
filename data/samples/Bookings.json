@@ -1,0 +1,17 @@
+{
+  "_id": { "$oid": "676a40000000000000000001" },
+  "guestId": { "$oid": "676a30000000000000000001" },
+  "hotel": {
+    "_id": { "$oid": "676a10000000000000000001" },
+    "name": "Rixos President Astana"
+  },
+  "room": {
+    "_id": { "$oid": "676a20000000000000000001" },
+    "roomNumber": "305"
+  },
+  "checkIn": { "$date": "2026-12-20T14:00:00Z" },
+  "checkOut": { "$date": "2026-12-23T12:00:00Z" },
+  "totalPrice": { "$numberDecimal": "195000.00" },
+  "status": "completed",
+  "createdAt": { "$date": "2026-12-15T10:25:00Z" }
+}

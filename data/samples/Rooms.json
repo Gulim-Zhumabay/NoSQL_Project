@@ -1,0 +1,13 @@
+{
+  "_id": { "$oid": "676a20000000000000000001" },
+  "hotelId": { "$oid": "676a10000000000000000001" },
+  "roomNumber": "305",
+  "type": "double",
+  "pricePerNight": { "$numberDecimal": "65000.00" },
+  "capacity": 2,
+  "amenities": ["wifi", "tv", "minibar", "air conditioning", "private bathroom", "hairdryer", "safe"],
+  "bookedDates": [
+    { "$date": "2027-01-15T00:00:00Z" },
+    { "$date": "2027-01-16T00:00:00Z" }
+  ]
+}

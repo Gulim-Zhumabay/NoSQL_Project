@@ -1,0 +1,12 @@
+{
+  "_id": { "$oid": "676a50000000000000000001" },
+  "hotelId": { "$oid": "676a10000000000000000001" },
+  "bookingId": { "$oid": "676a40000000000000000001" },
+  "guest": {
+    "_id": { "$oid": "676a30000000000000000001" },
+    "fullName": "Aruzhan Sadykova"
+  },
+  "rating": 5,
+  "comment": "I really enjoyed my stay.",
+  "createdAt": { "$date": "2026-12-24T09:15:00Z" }
+}
