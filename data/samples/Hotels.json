@@ -14,7 +14,7 @@
       "reviewId": { "$oid": "676a50000000000000000001" },
       "guestName": "Aruzhan Sadykova",
       "rating": 5,
-      "comment": "Excellent hotel with comfortable rooms, friendly staff and a great breakfast. The location is very convenient.",
+      "comment": "I really enjoyed my stay.",
       "createdAt": { "$date": "2026-12-24T09:15:00Z" }
     }
   ]
