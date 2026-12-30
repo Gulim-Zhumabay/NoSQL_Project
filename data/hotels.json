@@ -1,0 +1,3321 @@
+[
+  {
+    "_id": {
+      "$oid": "010000000000000000000001"
+    },
+    "name": "Qonaq Saryarka Astana",
+    "city": "Astana",
+    "address": {
+      "street": "Example Street 1",
+      "zip": "010001"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "2.0"
+    },
+    "ratingCount": {
+      "$numberInt": "1"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000013d"
+        },
+        "guestName": "Azamat Muratov",
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room needs improvement.",
+        "createdAt": {
+          "$date": "2026-12-30T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000002"
+    },
+    "name": "Qonaq Dala Astana",
+    "city": "Astana",
+    "address": {
+      "street": "Example Street 2",
+      "zip": "010002"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.04"
+    },
+    "ratingCount": {
+      "$numberInt": "25"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000000c"
+        },
+        "guestName": "Dana Nurgali",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-18T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000014"
+        },
+        "guestName": "Tomiris Sadykova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-14T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000119"
+        },
+        "guestName": "Adil Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-07T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000d6"
+        },
+        "guestName": "Tomiris Bekova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-29T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000034"
+        },
+        "guestName": "Aigerim Asanova",
+        "rating": {
+          "$numberInt": "1"
+        },
+        "comment": "The stay was disappointing.",
+        "createdAt": {
+          "$date": "2026-11-07T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000003"
+    },
+    "name": "Qonaq Samal Astana",
+    "city": "Astana",
+    "address": {
+      "street": "Example Street 3",
+      "zip": "010003"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "5.0"
+    },
+    "ratingCount": {
+      "$numberInt": "2"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000172"
+        },
+        "guestName": "Tomiris Asanova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-14T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000010b"
+        },
+        "guestName": "Ali Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-09-22T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000004"
+    },
+    "name": "Qonaq Arman Astana",
+    "city": "Astana",
+    "address": {
+      "street": "Example Street 4",
+      "zip": "010004"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.0"
+    },
+    "ratingCount": {
+      "$numberInt": "1"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000b7"
+        },
+        "guestName": "Ali Muratov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-08-07T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000005"
+    },
+    "name": "Qonaq Aspan Astana",
+    "city": "Astana",
+    "address": {
+      "street": "Example Street 5",
+      "zip": "010005"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.8"
+    },
+    "ratingCount": {
+      "$numberInt": "5"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000da"
+        },
+        "guestName": "Dias Sadykova",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-29T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000b3"
+        },
+        "guestName": "Azamat Bekova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-10T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000018d"
+        },
+        "guestName": "Adil Kenzhe",
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room needs improvement.",
+        "createdAt": {
+          "$date": "2026-10-30T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000053"
+        },
+        "guestName": "Azamat Asanova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-08-27T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a6"
+        },
+        "guestName": "Azamat Nurgali",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-07-19T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000006"
+    },
+    "name": "Qonaq Tulpar Astana",
+    "city": "Astana",
+    "address": {
+      "street": "Example Street 6",
+      "zip": "010006"
+    },
+    "stars": {
+      "$numberInt": "3"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.22"
+    },
+    "ratingCount": {
+      "$numberInt": "18"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000006d"
+        },
+        "guestName": "Dias Kenzhe",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-29T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000005c"
+        },
+        "guestName": "Azamat Asanova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-26T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c0"
+        },
+        "guestName": "Dias Muratov",
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room needs improvement.",
+        "createdAt": {
+          "$date": "2026-12-22T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000008c"
+        },
+        "guestName": "Miras Sadykova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-12T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000133"
+        },
+        "guestName": "Dana Muratov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-01T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000007"
+    },
+    "name": "Qonaq Alatau Astana",
+    "city": "Astana",
+    "address": {
+      "street": "Example Street 7",
+      "zip": "010007"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.62"
+    },
+    "ratingCount": {
+      "$numberInt": "8"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000029"
+        },
+        "guestName": "Dana Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-25T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000011f"
+        },
+        "guestName": "Miras Sadykova",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-19T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000099"
+        },
+        "guestName": "Aruzhan Omarov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-09T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000e2"
+        },
+        "guestName": "Ali Tulegen",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-31T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000040"
+        },
+        "guestName": "Dias Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-09T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000008"
+    },
+    "name": "Qonaq Orda Astana",
+    "city": "Astana",
+    "address": {
+      "street": "Example Street 8",
+      "zip": "010008"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.75"
+    },
+    "ratingCount": {
+      "$numberInt": "4"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000109"
+        },
+        "guestName": "Dana Kenzhe",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-03T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000012a"
+        },
+        "guestName": "Amina Saparov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-08-02T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000162"
+        },
+        "guestName": "Adil Tulegen",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-07-20T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000f0"
+        },
+        "guestName": "Dias Kenzhe",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-07-20T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000009"
+    },
+    "name": "Qonaq Koktem Astana",
+    "city": "Astana",
+    "address": {
+      "street": "Example Street 9",
+      "zip": "010009"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.4"
+    },
+    "ratingCount": {
+      "$numberInt": "10"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000031"
+        },
+        "guestName": "Azamat Asanova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-20T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000123"
+        },
+        "guestName": "Miras Nurgali",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-11T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000ce"
+        },
+        "guestName": "Aruzhan Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-09T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000129"
+        },
+        "guestName": "Miras Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-17T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000118"
+        },
+        "guestName": "Ali Akhmetova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-15T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000a"
+    },
+    "name": "Qonaq Sunrise Astana",
+    "city": "Astana",
+    "address": {
+      "street": "Example Street 10",
+      "zip": "010010"
+    },
+    "stars": {
+      "$numberInt": "2"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.17"
+    },
+    "ratingCount": {
+      "$numberInt": "12"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000d0"
+        },
+        "guestName": "Dias Kenzhe",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-13T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000011e"
+        },
+        "guestName": "Dana Omarov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-10T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000158"
+        },
+        "guestName": "Miras Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-09T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000de"
+        },
+        "guestName": "Aigerim Tulegen",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-29T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000164"
+        },
+        "guestName": "Dias Nurgali",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-10-26T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000b"
+    },
+    "name": "Qonaq Saryarka Almaty",
+    "city": "Almaty",
+    "address": {
+      "street": "Example Street 11",
+      "zip": "010011"
+    },
+    "stars": {
+      "$numberInt": "5"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.36"
+    },
+    "ratingCount": {
+      "$numberInt": "14"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a7"
+        },
+        "guestName": "Azamat Tulegen",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-19T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000007f"
+        },
+        "guestName": "Ali Akhmetova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-08T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000bd"
+        },
+        "guestName": "Aigerim Muratov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-20T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000178"
+        },
+        "guestName": "Amina Saparov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-16T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000094"
+        },
+        "guestName": "Amina Akhmetova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-13T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000c"
+    },
+    "name": "Qonaq Dala Almaty",
+    "city": "Almaty",
+    "address": {
+      "street": "Example Street 12",
+      "zip": "010012"
+    },
+    "stars": {
+      "$numberInt": "3"
+    },
+    "ratingAvg": {
+      "$numberDouble": "0.0"
+    },
+    "ratingCount": {
+      "$numberInt": "0"
+    },
+    "recentReviews": []
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000d"
+    },
+    "name": "Qonaq Samal Almaty",
+    "city": "Almaty",
+    "address": {
+      "street": "Example Street 13",
+      "zip": "010013"
+    },
+    "stars": {
+      "$numberInt": "5"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.0"
+    },
+    "ratingCount": {
+      "$numberInt": "18"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000009d"
+        },
+        "guestName": "Azamat Nurgali",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-30T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000016e"
+        },
+        "guestName": "Miras Nurgali",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-18T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000182"
+        },
+        "guestName": "Ali Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-17T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000181"
+        },
+        "guestName": "Dias Kenzhe",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-16T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000000a"
+        },
+        "guestName": "Dana Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-04T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000e"
+    },
+    "name": "Qonaq Arman Almaty",
+    "city": "Almaty",
+    "address": {
+      "street": "Example Street 14",
+      "zip": "010014"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.0"
+    },
+    "ratingCount": {
+      "$numberInt": "1"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000016b"
+        },
+        "guestName": "Dias Saparov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-18T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000f"
+    },
+    "name": "Qonaq Aspan Almaty",
+    "city": "Almaty",
+    "address": {
+      "street": "Example Street 15",
+      "zip": "010015"
+    },
+    "stars": {
+      "$numberInt": "5"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.25"
+    },
+    "ratingCount": {
+      "$numberInt": "4"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000132"
+        },
+        "guestName": "Miras Sadykova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-06T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000055"
+        },
+        "guestName": "Dana Asanova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-02T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000008e"
+        },
+        "guestName": "Aruzhan Bekova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-08-11T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000052"
+        },
+        "guestName": "Aigerim Bekova",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-08-11T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000010"
+    },
+    "name": "Qonaq Tulpar Almaty",
+    "city": "Almaty",
+    "address": {
+      "street": "Example Street 16",
+      "zip": "010016"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.0"
+    },
+    "ratingCount": {
+      "$numberInt": "1"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000004c"
+        },
+        "guestName": "Tomiris Omarov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-10-29T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000011"
+    },
+    "name": "Qonaq Alatau Almaty",
+    "city": "Almaty",
+    "address": {
+      "street": "Example Street 17",
+      "zip": "010017"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.95"
+    },
+    "ratingCount": {
+      "$numberInt": "20"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000004e"
+        },
+        "guestName": "Azamat Omarov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-30T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000d3"
+        },
+        "guestName": "Tomiris Tulegen",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-18T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000085"
+        },
+        "guestName": "Dana Asanova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-17T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000081"
+        },
+        "guestName": "Adil Tulegen",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-07T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000006b"
+        },
+        "guestName": "Aigerim Nurgali",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-05T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000012"
+    },
+    "name": "Qonaq Orda Almaty",
+    "city": "Almaty",
+    "address": {
+      "street": "Example Street 18",
+      "zip": "010018"
+    },
+    "stars": {
+      "$numberInt": "3"
+    },
+    "ratingAvg": {
+      "$numberDouble": "5.0"
+    },
+    "ratingCount": {
+      "$numberInt": "1"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000187"
+        },
+        "guestName": "Azamat Asanova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-29T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000013"
+    },
+    "name": "Qonaq Koktem Almaty",
+    "city": "Almaty",
+    "address": {
+      "street": "Example Street 19",
+      "zip": "010019"
+    },
+    "stars": {
+      "$numberInt": "2"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.2"
+    },
+    "ratingCount": {
+      "$numberInt": "5"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000f5"
+        },
+        "guestName": "Aruzhan Muratov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-10-08T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000e4"
+        },
+        "guestName": "Miras Kenzhe",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-09-16T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000024"
+        },
+        "guestName": "Miras Muratov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-08-30T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000139"
+        },
+        "guestName": "Dana Tulegen",
+        "rating": {
+          "$numberInt": "1"
+        },
+        "comment": "The stay was disappointing.",
+        "createdAt": {
+          "$date": "2026-08-29T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000015a"
+        },
+        "guestName": "Dias Akhmetova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-08-08T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000014"
+    },
+    "name": "Qonaq Sunrise Almaty",
+    "city": "Almaty",
+    "address": {
+      "street": "Example Street 20",
+      "zip": "010020"
+    },
+    "stars": {
+      "$numberInt": "5"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.67"
+    },
+    "ratingCount": {
+      "$numberInt": "3"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000050"
+        },
+        "guestName": "Tomiris Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-19T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000068"
+        },
+        "guestName": "Dias Bekova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-09-20T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000000d"
+        },
+        "guestName": "Aruzhan Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-08-01T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000015"
+    },
+    "name": "Qonaq Saryarka Shymkent",
+    "city": "Shymkent",
+    "address": {
+      "street": "Example Street 21",
+      "zip": "010021"
+    },
+    "stars": {
+      "$numberInt": "5"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.2"
+    },
+    "ratingCount": {
+      "$numberInt": "5"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000056"
+        },
+        "guestName": "Miras Saparov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-11-20T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a8"
+        },
+        "guestName": "Aigerim Tulegen",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-30T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000167"
+        },
+        "guestName": "Amina Omarov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-09-21T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000176"
+        },
+        "guestName": "Tomiris Nurgali",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-09-13T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000fd"
+        },
+        "guestName": "Aruzhan Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-08-31T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000016"
+    },
+    "name": "Qonaq Dala Shymkent",
+    "city": "Shymkent",
+    "address": {
+      "street": "Example Street 22",
+      "zip": "010022"
+    },
+    "stars": {
+      "$numberInt": "3"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.96"
+    },
+    "ratingCount": {
+      "$numberInt": "24"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000089"
+        },
+        "guestName": "Ali Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-21T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000177"
+        },
+        "guestName": "Tomiris Bekova",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-17T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000d5"
+        },
+        "guestName": "Ali Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-16T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000116"
+        },
+        "guestName": "Adil Omarov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-15T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000106"
+        },
+        "guestName": "Miras Muratov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-15T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000017"
+    },
+    "name": "Qonaq Samal Shymkent",
+    "city": "Shymkent",
+    "address": {
+      "street": "Example Street 23",
+      "zip": "010023"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.33"
+    },
+    "ratingCount": {
+      "$numberInt": "3"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000027"
+        },
+        "guestName": "Adil Saparov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-24T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000142"
+        },
+        "guestName": "Aruzhan Akhmetova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-07-22T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000083"
+        },
+        "guestName": "Adil Kenzhe",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-07-10T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000018"
+    },
+    "name": "Qonaq Arman Shymkent",
+    "city": "Shymkent",
+    "address": {
+      "street": "Example Street 24",
+      "zip": "010024"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.93"
+    },
+    "ratingCount": {
+      "$numberInt": "14"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000f7"
+        },
+        "guestName": "Dias Tulegen",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-16T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000ed"
+        },
+        "guestName": "Ali Kenzhe",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-04T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000075"
+        },
+        "guestName": "Miras Nurgali",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-04T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000fa"
+        },
+        "guestName": "Amina Sadykova",
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room needs improvement.",
+        "createdAt": {
+          "$date": "2026-11-22T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000186"
+        },
+        "guestName": "Ali Sadykova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-18T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000019"
+    },
+    "name": "Qonaq Aspan Shymkent",
+    "city": "Shymkent",
+    "address": {
+      "street": "Example Street 25",
+      "zip": "010025"
+    },
+    "stars": {
+      "$numberInt": "5"
+    },
+    "ratingAvg": {
+      "$numberDouble": "5.0"
+    },
+    "ratingCount": {
+      "$numberInt": "1"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000002b"
+        },
+        "guestName": "Tomiris Kenzhe",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-09-15T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001a"
+    },
+    "name": "Qonaq Tulpar Shymkent",
+    "city": "Shymkent",
+    "address": {
+      "street": "Example Street 26",
+      "zip": "010026"
+    },
+    "stars": {
+      "$numberInt": "2"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.67"
+    },
+    "ratingCount": {
+      "$numberInt": "6"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000005d"
+        },
+        "guestName": "Adil Kenzhe",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-11-16T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000005"
+        },
+        "guestName": "Ali Akhmetova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-03T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000007a"
+        },
+        "guestName": "Adil Kenzhe",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-09-29T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000130"
+        },
+        "guestName": "Adil Kenzhe",
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room needs improvement.",
+        "createdAt": {
+          "$date": "2026-08-29T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000d8"
+        },
+        "guestName": "Tomiris Bekova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-08-26T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001b"
+    },
+    "name": "Qonaq Alatau Shymkent",
+    "city": "Shymkent",
+    "address": {
+      "street": "Example Street 27",
+      "zip": "010027"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.5"
+    },
+    "ratingCount": {
+      "$numberInt": "2"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000ee"
+        },
+        "guestName": "Miras Saparov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-30T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000157"
+        },
+        "guestName": "Amina Asanova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-08T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001c"
+    },
+    "name": "Qonaq Orda Shymkent",
+    "city": "Shymkent",
+    "address": {
+      "street": "Example Street 28",
+      "zip": "010028"
+    },
+    "stars": {
+      "$numberInt": "3"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.06"
+    },
+    "ratingCount": {
+      "$numberInt": "17"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000009f"
+        },
+        "guestName": "Adil Saparov",
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room needs improvement.",
+        "createdAt": {
+          "$date": "2026-12-30T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000fb"
+        },
+        "guestName": "Dana Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-18T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000087"
+        },
+        "guestName": "Dana Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-20T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a1"
+        },
+        "guestName": "Aruzhan Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-15T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000000f"
+        },
+        "guestName": "Aruzhan Muratov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-11T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001d"
+    },
+    "name": "Qonaq Koktem Shymkent",
+    "city": "Shymkent",
+    "address": {
+      "street": "Example Street 29",
+      "zip": "010029"
+    },
+    "stars": {
+      "$numberInt": "3"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.38"
+    },
+    "ratingCount": {
+      "$numberInt": "8"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000137"
+        },
+        "guestName": "Dias Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-28T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000e9"
+        },
+        "guestName": "Amina Bekova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-24T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000006e"
+        },
+        "guestName": "Aruzhan Muratov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-06T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000005f"
+        },
+        "guestName": "Aigerim Saparov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-06T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000002a"
+        },
+        "guestName": "Ali Tulegen",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-10-09T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001e"
+    },
+    "name": "Qonaq Sunrise Shymkent",
+    "city": "Shymkent",
+    "address": {
+      "street": "Example Street 30",
+      "zip": "010030"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.33"
+    },
+    "ratingCount": {
+      "$numberInt": "3"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000013e"
+        },
+        "guestName": "Miras Tulegen",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-09-12T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000012c"
+        },
+        "guestName": "Ali Akhmetova",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-08-14T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000db"
+        },
+        "guestName": "Dana Tulegen",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-08-09T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001f"
+    },
+    "name": "Qonaq Saryarka Karaganda",
+    "city": "Karaganda",
+    "address": {
+      "street": "Example Street 31",
+      "zip": "010031"
+    },
+    "stars": {
+      "$numberInt": "2"
+    },
+    "ratingAvg": {
+      "$numberDouble": "5.0"
+    },
+    "ratingCount": {
+      "$numberInt": "1"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000003c"
+        },
+        "guestName": "Aruzhan Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-12T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000020"
+    },
+    "name": "Qonaq Dala Karaganda",
+    "city": "Karaganda",
+    "address": {
+      "street": "Example Street 32",
+      "zip": "010032"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.94"
+    },
+    "ratingCount": {
+      "$numberInt": "18"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000042"
+        },
+        "guestName": "Aruzhan Akhmetova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-26T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000ad"
+        },
+        "guestName": "Azamat Muratov",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-04T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000090"
+        },
+        "guestName": "Aruzhan Akhmetova",
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room needs improvement.",
+        "createdAt": {
+          "$date": "2026-10-24T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000101"
+        },
+        "guestName": "Dias Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-14T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000007b"
+        },
+        "guestName": "Ali Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-09T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000021"
+    },
+    "name": "Qonaq Samal Karaganda",
+    "city": "Karaganda",
+    "address": {
+      "street": "Example Street 33",
+      "zip": "010033"
+    },
+    "stars": {
+      "$numberInt": "5"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.0"
+    },
+    "ratingCount": {
+      "$numberInt": "3"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000e1"
+        },
+        "guestName": "Dias Nurgali",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-10-20T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000d4"
+        },
+        "guestName": "Tomiris Saparov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-03T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000035"
+        },
+        "guestName": "Amina Bekova",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-07-18T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000022"
+    },
+    "name": "Qonaq Arman Karaganda",
+    "city": "Karaganda",
+    "address": {
+      "street": "Example Street 34",
+      "zip": "010034"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.0"
+    },
+    "ratingCount": {
+      "$numberInt": "2"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000179"
+        },
+        "guestName": "Tomiris Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-29T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000e6"
+        },
+        "guestName": "Ali Sadykova",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-07-29T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000023"
+    },
+    "name": "Qonaq Aspan Karaganda",
+    "city": "Karaganda",
+    "address": {
+      "street": "Example Street 35",
+      "zip": "010035"
+    },
+    "stars": {
+      "$numberInt": "5"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.4"
+    },
+    "ratingCount": {
+      "$numberInt": "15"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000ea"
+        },
+        "guestName": "Aruzhan Sadykova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-11T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000111"
+        },
+        "guestName": "Dana Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-29T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000022"
+        },
+        "guestName": "Ali Saparov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-14T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000072"
+        },
+        "guestName": "Tomiris Akhmetova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-06T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000065"
+        },
+        "guestName": "Miras Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-22T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000024"
+    },
+    "name": "Qonaq Tulpar Karaganda",
+    "city": "Karaganda",
+    "address": {
+      "street": "Example Street 36",
+      "zip": "010036"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "5.0"
+    },
+    "ratingCount": {
+      "$numberInt": "1"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000160"
+        },
+        "guestName": "Tomiris Asanova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-09-09T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000025"
+    },
+    "name": "Qonaq Alatau Karaganda",
+    "city": "Karaganda",
+    "address": {
+      "street": "Example Street 37",
+      "zip": "010037"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "0.0"
+    },
+    "ratingCount": {
+      "$numberInt": "0"
+    },
+    "recentReviews": []
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000026"
+    },
+    "name": "Qonaq Orda Karaganda",
+    "city": "Karaganda",
+    "address": {
+      "street": "Example Street 38",
+      "zip": "010038"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.12"
+    },
+    "ratingCount": {
+      "$numberInt": "8"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000002e"
+        },
+        "guestName": "Dias Akhmetova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-09T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000088"
+        },
+        "guestName": "Azamat Kenzhe",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-28T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000018b"
+        },
+        "guestName": "Ali Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-04T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c2"
+        },
+        "guestName": "Aruzhan Bekova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-09-24T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000bf"
+        },
+        "guestName": "Miras Tulegen",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-09-19T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000027"
+    },
+    "name": "Qonaq Koktem Karaganda",
+    "city": "Karaganda",
+    "address": {
+      "street": "Example Street 39",
+      "zip": "010039"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.0"
+    },
+    "ratingCount": {
+      "$numberInt": "2"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000127"
+        },
+        "guestName": "Adil Kenzhe",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-16T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000026"
+        },
+        "guestName": "Aruzhan Kenzhe",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-09-09T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000028"
+    },
+    "name": "Qonaq Sunrise Karaganda",
+    "city": "Karaganda",
+    "address": {
+      "street": "Example Street 40",
+      "zip": "010040"
+    },
+    "stars": {
+      "$numberInt": "3"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.0"
+    },
+    "ratingCount": {
+      "$numberInt": "2"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000005b"
+        },
+        "guestName": "Miras Saparov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-10-20T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000151"
+        },
+        "guestName": "Tomiris Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-10-01T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000029"
+    },
+    "name": "Qonaq Saryarka Aktau",
+    "city": "Aktau",
+    "address": {
+      "street": "Example Street 41",
+      "zip": "010041"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.29"
+    },
+    "ratingCount": {
+      "$numberInt": "14"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000033"
+        },
+        "guestName": "Tomiris Omarov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-27T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000171"
+        },
+        "guestName": "Tomiris Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-25T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000008a"
+        },
+        "guestName": "Tomiris Asanova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-02T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c4"
+        },
+        "guestName": "Ali Nurgali",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-11-15T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000001c"
+        },
+        "guestName": "Miras Muratov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-11-08T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000002a"
+    },
+    "name": "Qonaq Dala Aktau",
+    "city": "Aktau",
+    "address": {
+      "street": "Example Street 42",
+      "zip": "010042"
+    },
+    "stars": {
+      "$numberInt": "3"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.5"
+    },
+    "ratingCount": {
+      "$numberInt": "4"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000011d"
+        },
+        "guestName": "Dana Muratov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-16T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000184"
+        },
+        "guestName": "Ali Tulegen",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-10-07T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000006f"
+        },
+        "guestName": "Azamat Muratov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-08-17T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000122"
+        },
+        "guestName": "Miras Asanova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-07-16T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000002b"
+    },
+    "name": "Qonaq Samal Aktau",
+    "city": "Aktau",
+    "address": {
+      "street": "Example Street 43",
+      "zip": "010043"
+    },
+    "stars": {
+      "$numberInt": "2"
+    },
+    "ratingAvg": {
+      "$numberDouble": "0.0"
+    },
+    "ratingCount": {
+      "$numberInt": "0"
+    },
+    "recentReviews": []
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000002c"
+    },
+    "name": "Qonaq Arman Aktau",
+    "city": "Aktau",
+    "address": {
+      "street": "Example Street 44",
+      "zip": "010044"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.83"
+    },
+    "ratingCount": {
+      "$numberInt": "24"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000098"
+        },
+        "guestName": "Miras Tulegen",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-27T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000014f"
+        },
+        "guestName": "Aigerim Sadykova",
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room needs improvement.",
+        "createdAt": {
+          "$date": "2026-12-26T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000054"
+        },
+        "guestName": "Miras Nurgali",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-23T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000092"
+        },
+        "guestName": "Aruzhan Akhmetova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-16T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000007e"
+        },
+        "guestName": "Amina Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-15T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000002d"
+    },
+    "name": "Qonaq Aspan Aktau",
+    "city": "Aktau",
+    "address": {
+      "street": "Example Street 45",
+      "zip": "010045"
+    },
+    "stars": {
+      "$numberInt": "5"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.25"
+    },
+    "ratingCount": {
+      "$numberInt": "4"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000009"
+        },
+        "guestName": "Aigerim Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-20T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000010e"
+        },
+        "guestName": "Aigerim Bekova",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-10-15T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000bc"
+        },
+        "guestName": "Miras Tulegen",
+        "rating": {
+          "$numberInt": "1"
+        },
+        "comment": "The stay was disappointing.",
+        "createdAt": {
+          "$date": "2026-09-26T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000069"
+        },
+        "guestName": "Dana Kenzhe",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-08-22T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000002e"
+    },
+    "name": "Qonaq Tulpar Aktau",
+    "city": "Aktau",
+    "address": {
+      "street": "Example Street 46",
+      "zip": "010046"
+    },
+    "stars": {
+      "$numberInt": "3"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.14"
+    },
+    "ratingCount": {
+      "$numberInt": "22"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000074"
+        },
+        "guestName": "Aruzhan Kenzhe",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-25T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000030"
+        },
+        "guestName": "Azamat Nurgali",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-21T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000110"
+        },
+        "guestName": "Ali Kenzhe",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-20T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000114"
+        },
+        "guestName": "Adil Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-05T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000e5"
+        },
+        "guestName": "Tomiris Tulegen",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-29T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000002f"
+    },
+    "name": "Qonaq Alatau Aktau",
+    "city": "Aktau",
+    "address": {
+      "street": "Example Street 47",
+      "zip": "010047"
+    },
+    "stars": {
+      "$numberInt": "2"
+    },
+    "ratingAvg": {
+      "$numberDouble": "3.5"
+    },
+    "ratingCount": {
+      "$numberInt": "8"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000007"
+        },
+        "guestName": "Aruzhan Muratov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-21T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000183"
+        },
+        "guestName": "Dana Tulegen",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-11-29T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000001a"
+        },
+        "guestName": "Miras Sadykova",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-28T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000017f"
+        },
+        "guestName": "Amina Omarov",
+        "rating": {
+          "$numberInt": "1"
+        },
+        "comment": "The stay was disappointing.",
+        "createdAt": {
+          "$date": "2026-11-25T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000002d"
+        },
+        "guestName": "Dana Kenzhe",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-11-13T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000030"
+    },
+    "name": "Qonaq Orda Aktau",
+    "city": "Aktau",
+    "address": {
+      "street": "Example Street 48",
+      "zip": "010048"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.24"
+    },
+    "ratingCount": {
+      "$numberInt": "21"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000008d"
+        },
+        "guestName": "Adil Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-30T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000f8"
+        },
+        "guestName": "Tomiris Kenzhe",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-26T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000044"
+        },
+        "guestName": "Adil Tulegen",
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room needs improvement.",
+        "createdAt": {
+          "$date": "2026-12-24T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000048"
+        },
+        "guestName": "Dana Muratov",
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "An average stay.",
+        "createdAt": {
+          "$date": "2026-12-02T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000032"
+        },
+        "guestName": "Dias Muratov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-27T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000031"
+    },
+    "name": "Qonaq Koktem Aktau",
+    "city": "Aktau",
+    "address": {
+      "street": "Example Street 49",
+      "zip": "010049"
+    },
+    "stars": {
+      "$numberInt": "4"
+    },
+    "ratingAvg": {
+      "$numberDouble": "4.13"
+    },
+    "ratingCount": {
+      "$numberInt": "15"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000002c"
+        },
+        "guestName": "Ali Akhmetova",
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable room and helpful staff.",
+        "createdAt": {
+          "$date": "2026-12-30T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000059"
+        },
+        "guestName": "Adil Tulegen",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-11T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000016"
+        },
+        "guestName": "Aruzhan Saparov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-04T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000020"
+        },
+        "guestName": "Adil Omarov",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-12-02T15:00:00Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000001e"
+        },
+        "guestName": "Adil Nurgali",
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Excellent stay. Would recommend.",
+        "createdAt": {
+          "$date": "2026-11-13T15:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000032"
+    },
+    "name": "Qonaq Sunrise Aktau",
+    "city": "Aktau",
+    "address": {
+      "street": "Example Street 50",
+      "zip": "010050"
+    },
+    "stars": {
+      "$numberInt": "5"
+    },
+    "ratingAvg": {
+      "$numberDouble": "0.0"
+    },
+    "ratingCount": {
+      "$numberInt": "0"
+    },
+    "recentReviews": []
+  }
+]
