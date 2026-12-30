@@ -1,5 +1,5 @@
-// Q6 (Operation 6). What are the guest's five latest bookings?
+// Operation 6. What are the guest's latest bookings at the selected hotel?
 
 db = db.getSiblingDB("qonaq");
 
-db.bookings.find({ guestId: ObjectId("030000000000000000000001") }).sort({ checkIn: -1 }).limit(5);
+db.bookings.find({ guestId: ObjectId("030000000000000000000001"), "hotel._id": ObjectId("010000000000000000000001") }).sort({ checkIn: -1 }).limit(5);
