@@ -3,6 +3,6 @@ db = db.getSiblingDB("qonaq");
 
 var booking = db.bookings.findOne({ _id: ObjectId("ff0000000000000000000001") });
 
-db.bookings.updateOne({ _id: booking._id }, { $set: { status: "cancelled" } });
+printjson(db.bookings.updateOne({ _id: booking._id }, { $set: { status: "cancelled" } }));
 
-db.rooms.updateOne({ _id: booking.room._id }, { $pull: { bookedDates: { $in: [ISODate("2027-01-10"), ISODate("2027-01-11")] } } });
+printjson(db.rooms.updateOne({ _id: booking.room._id }, { $pull: { bookedDates: { $in: [ISODate("2027-01-10"), ISODate("2027-01-11")] } } }));
