@@ -2,4 +2,4 @@
 
 db = db.getSiblingDB("qonaq");
 
-db.bookings.find({ guestId: ObjectId("030000000000000000000001"), "hotel._id": ObjectId("010000000000000000000001") }).sort({ checkIn: -1 }).limit(5);
+printjson(db.bookings.find({ guestId: ObjectId("030000000000000000000001"), "hotel._id": ObjectId("010000000000000000000001") }).sort({ checkIn: -1 }).limit(5).toArray());
